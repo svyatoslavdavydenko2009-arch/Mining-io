@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mining.io — улучшенная версия</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel">
+      <h1>⛏️ Mining.io</h1>
+      <p class="subtitle">Собирай руду, избегай камней и прокачивай шахтёра.</p>
+
+      <div class="stats">
+        <div><span>Счёт</span><strong id="score">0</strong></div>
+        <div><span>Энергия</span><strong id="energy">100</strong></div>
+        <div><span>Уровень</span><strong id="level">1</strong></div>
+        <div><span>Комбо</span><strong id="combo">x1</strong></div>
+      </div>
+
+      <div class="controls">
+        <button id="restartBtn">Новая игра</button>
+        <button id="upgradeBtn">Улучшить кирку (50)</button>
+      </div>
+
+      <ul class="tips">
+        <li>Управление: стрелки или WASD</li>
+        <li>💎 Кристаллы дают много очков и энергию</li>
+        <li>🪨 Камни отнимают энергию</li>
+      </ul>
+    </section>
+
+    <section class="game-wrap">
+      <canvas id="game" width="640" height="480" aria-label="Игровое поле"></canvas>
+      <div class="overlay hidden" id="overlay">
+        <h2 id="overlayTitle"></h2>
+        <p id="overlayText"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
